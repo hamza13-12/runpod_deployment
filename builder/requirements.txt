@@ -1,0 +1,7 @@
+runpod
+torch
+pillow
+transformers
+huggingface_hub
+sentencepiece
+accelerate

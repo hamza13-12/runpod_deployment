@@ -1,0 +1,7 @@
+{
+  "input": {
+    "message": "Hello, how are you?",
+    "style": "Sweet",
+    "max_new_tokens": 100
+  }
+}
